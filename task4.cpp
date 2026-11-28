@@ -1,7 +1,8 @@
 #include <iostream>
 using namespace std;
 
-// my name, registration number and section go here
+//Shivam Kumar 55585
+//BSCS-15-D
 
 int comps = 0;
 int swaps = 0;
